@@ -1,9 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Xach Hill — Transmedia Artist</title>
   <meta name="description" content="Portfolio of Xach Hill, British-Kiwi transmedia artist working across sculpture, code, and poetry.">
   <link rel="canonical" href="https://xachhill.com/">
@@ -17,16 +16,14 @@
   <meta name="twitter:title" content="Xach Hill — Transmedia Artist">
   <meta name="twitter:description" content="Portfolio of Xach Hill, British-Kiwi transmedia artist working across sculpture, code, and poetry.">
   <meta name="twitter:image" content="https://xachhill.com/assets/images/Scroller3.png">
-  <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300..500&display=swap">
+<link rel="stylesheet" href="site/style.css">
+<link rel="preload" href="site/content.json" as="fetch" crossorigin>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -68,33 +65,24 @@
   </script>
 </head>
 <body>
-  <button class="menu-btn" aria-label="Toggle Menu" aria-controls="sidebar" aria-expanded="false">
-    ☰
-  </button>
-  <div class="sidebar" id="sidebar">
-    <nav>
-      <a href="index.html">Xach Hill - 2001</a>
-      <a href="inLightPouredSkin.html">In Light Poured Skin - 2026</a>
-      <a href="iLiveThereWithYou.html">I Live There With You - 2026</a>
-      <a href="ThePlaceWhereItIsBuried.html">The Place Where It's Buried - 2025</a>
-      <a href="m6wlb.html">memory 6.jpg What Lies Beneath - 2025</a>
-      <a href="020524.html">020524 - 2025</a>
-      <a href="ElectricHaibun.html">Electric Haibun - 2025</a>
-      <a href="Cuckoo.html">Cuckoo Calls - 2024</a>
-      <a href="HoneyTrap.html">Honey Trap - 2024</a>
-      <a href="BotsLeft.html">Only bots left - 2023</a>
-      <a href="Scroller.html">Scroller - 2022</a>
-      <a href="GalleryIsClosed.html">The Gallery Is Closed - 2020</a>
-      <a href="https://video.xachhill.com/">Short Films</a>
-      <a href="About.html">About</a>
-    </nav>
-  </div>
-
-
-<div class="content">
-  <h1 class="visually-hidden">Xach Hill — Transmedia Artist</h1>
-  <img id="head" src="assets/images/Scroller3.png" alt="Gloomy sulken skull" width="1079" height="1058">
-</div>
-
+<canvas id="room" aria-hidden="true"></canvas>
+<a class="skip" href="#view">Skip to content</a>
+<header class="bar">
+  <a class="home" href="#/">Xach Hill</a>
+  <nav aria-label="Main">
+    <a href="#/works" data-nav="works">Works</a>
+    <a href="#/about" data-nav="about">About</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"></main>
+<dialog tabindex="-1" id="works" aria-label="All works"></dialog>
+<dialog tabindex="-1" id="photo" aria-label="Photograph"></dialog>
+<template id="plain"><div class="plain"><h1>Xach Hill</h1><p>Transmedia Artist</p><ul><li><a href="inLightPouredSkin.html?old">In Light Poured Skin</a> 2026</li><li><a href="iLiveThereWithYou.html?old">I Live There With You</a> 2026</li><li><a href="ThePlaceWhereItIsBuried.html?old">The Place Where It's Buried</a> 2025</li><li><a href="m6wlb.html?old">memory 6.jpg What Lies Beneath</a> 2025</li><li><a href="020524.html?old">020524</a> 2025</li><li><a href="ElectricHaibun.html?old">Electric Haibun</a> 2025</li><li><a href="Cuckoo.html?old">Cuckoo Calls</a> 2024</li><li><a href="HoneyTrap.html?old">Honey Trap</a> 2024</li><li><a href="BotsLeft.html?old">When There Is Only Bots Left</a> 2023</li><li><a href="Scroller.html?old">Scroller</a> 2022</li><li><a href="GalleryIsClosed.html?old">The Gallery Is Closed</a> 2020</li></ul><p><a href="About.html?old">About</a></p><p><a href="mailto:hello@ledastray.co.uk">hello@ledastray.co.uk</a></p><p><a href="mailto:x@xach.me">x@xach.me</a></p></div></template>
+<noscript><div class="plain"><h1>Xach Hill</h1><p>Transmedia Artist</p><ul><li><a href="inLightPouredSkin.html?old">In Light Poured Skin</a> 2026</li><li><a href="iLiveThereWithYou.html?old">I Live There With You</a> 2026</li><li><a href="ThePlaceWhereItIsBuried.html?old">The Place Where It's Buried</a> 2025</li><li><a href="m6wlb.html?old">memory 6.jpg What Lies Beneath</a> 2025</li><li><a href="020524.html?old">020524</a> 2025</li><li><a href="ElectricHaibun.html?old">Electric Haibun</a> 2025</li><li><a href="Cuckoo.html?old">Cuckoo Calls</a> 2024</li><li><a href="HoneyTrap.html?old">Honey Trap</a> 2024</li><li><a href="BotsLeft.html?old">When There Is Only Bots Left</a> 2023</li><li><a href="Scroller.html?old">Scroller</a> 2022</li><li><a href="GalleryIsClosed.html?old">The Gallery Is Closed</a> 2020</li></ul><p><a href="About.html?old">About</a></p><p><a href="mailto:hello@ledastray.co.uk">hello@ledastray.co.uk</a></p><p><a href="mailto:x@xach.me">x@xach.me</a></p></div></noscript>
+<script src="site/touch.js"></script>
+<script src="site/play.js"></script>
+<script src="site/model.js"></script>
+<script src="site/light.js"></script>
+<script src="site/app.js"></script>
 </body>
 </html>

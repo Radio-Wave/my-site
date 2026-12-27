@@ -1,0 +1,1601 @@
+{
+ "artist": {
+  "name": "Xach Hill",
+  "role": "Transmedia Artist",
+  "born": 2001
+ },
+ "homeImage": {
+  "w480": "img/home-scroller3-480.webp",
+  "w1200": "img/home-scroller3-1200.webp",
+  "w2000": "img/home-scroller3-2000.webp",
+  "width": 1079,
+  "height": 1058
+ },
+ "links": {
+  "shortFilms": "https://video.xachhill.com/",
+  "phreaking": "https://phreaking.co.uk",
+  "ledAstray": "https://ledastray.co.uk",
+  "instagram": "https://www.instagram.com/xach_hill",
+  "email": "x@xach.me",
+  "commissions": "hello@ledastray.co.uk",
+  "cuckooSoundcloud": "https://soundcloud.com/user-658238014/cuckcoo-calls"
+ },
+ "works": [
+  {
+   "slug": "in-light-poured-skin",
+   "title": "In Light Poured Skin",
+   "year": 2026,
+   "currentUrl": "inLightPouredSkin.html",
+   "meta": [
+    {
+     "label": "Medium",
+     "value": "78 LED matrix panels · Raspberry Pi · Generative software"
+    },
+    {
+     "label": "Exhibited",
+     "value": "Can We Start Again? · Phreaking Collective · 8–12 July 2026 AlgoFund · Peckham Digital · 27 August 2026"
+    },
+    {
+     "label": "Location",
+     "value": "55 Kennington Oval, London Vespers Club"
+    }
+   ],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "In Light Poured Skin — 2026"
+    },
+    {
+     "tag": "p",
+     "text": "78 LED panels suspended in an abandoned hall, draped and cascading with ivy that algorithmically grows down before decaying away to start again."
+    },
+    {
+     "tag": "p",
+     "text": "78 LED matrix panels · Raspberry Pi · Generative software"
+    },
+    {
+     "tag": "p",
+     "text": "Can We Start Again? · Phreaking Collective · 8–12 July 2026"
+    },
+    {
+     "tag": "p",
+     "text": "AlgoFund · Peckham Digital · 27 August 2026"
+    },
+    {
+     "tag": "p",
+     "text": "55 Kennington Oval, London"
+    },
+    {
+     "tag": "p",
+     "text": "Vespers Club"
+    },
+    {
+     "tag": "divider",
+     "text": "Project Breakdown"
+    },
+    {
+     "tag": "p",
+     "text": "In Light Poured Skin is an exploration of what happens if there is no reset, if we don't get to start again. It imagines what comes after plastic plants, when everything including nature is just pixels, and all surfaces are screens, and we've lost touch with the physical."
+    },
+    {
+     "tag": "p",
+     "text": "The work was made for Can We Start Again?, Phreaking Collective's first festival: five days of talks, workshops, film screenings, performances and artworks. It hung from the balcony of the festival's abandoned hall, above everything else that took place there."
+    },
+    {
+     "tag": "p",
+     "text": "Each panel holds a single leaf. No footage or images are used; every leaf is drawn from code, and each run of the piece grows different individuals. Growth spreads from panel to panel with a downward pull, like ivy finding its way, then decays back to dark panels before the cycle begins again."
+    },
+    {
+     "tag": "p",
+     "text": "The panels were rehung in August 2026 at Vespers Club for AlgoFund, a night of talks and performances raising money for Peckham Digital's fifth festival."
+    },
+    {
+     "tag": "divider",
+     "text": "Can We Start Again?"
+    },
+    {
+     "tag": "divider",
+     "text": "AlgoFund, Vespers Club"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-11-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-11-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-11-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Small LED panels hung across a hall balcony, glowing as a cascade of green ivy leaves",
+     "caption": "Can We Start Again? install, mid-cycle.",
+     "section": ""
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-2-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-2-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-2-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED ivy glowing green above a hall while people sit below",
+     "caption": "The full drape seen from the floor of the hall.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-6-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-6-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-6-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Green LED leaves spread sideways along a balcony rail and trail down the wall",
+     "caption": "Growth at full spread across the balcony.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-9-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-9-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-9-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Vertical strand of lit LED leaves hanging down into a dark panelled hall",
+     "caption": "Strands falling from the balcony toward the floor.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-16-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-16-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-16-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED ivy part way through decay, leaves turning from green to yellow to unlit",
+     "caption": "Colour dropping out of the oldest growth as the cycle turns.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-8-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-8-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-8-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED ivy glowing blue-green above a lamplit hall with sofas",
+     "caption": "The ivy over the lamplit hall.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-10-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-10-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-10-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED ivy above a lamplit hall, some leaves turning yellow",
+     "caption": "The same view later in the cycle, leaves beginning to yellow.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-4-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-4-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-4-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Green LED ivy hanging from the balcony of a wood-panelled hall in daylight",
+     "caption": "The hall in daylight.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-3-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-3-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-3-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED leaves running horizontally along wood panelling then dropping in a single strand",
+     "caption": "The lateral run along the balcony before the fall.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-7-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-7-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-7-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED ivy hung over a wood-panelled balcony beside a carved dedication plaque",
+     "caption": "Beside the hall's organ dedication.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-17-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-17-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-17-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Musicians performing in a red-lit hall with the green LED ivy glowing above them",
+     "caption": "The work above a live set in the same room.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-1-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-1-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-1-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Close view of individual LED panels each displaying a single ivy leaf in green and yellow",
+     "caption": "Individual leaves — green growth above, yellowing below.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-14-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-14-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-14-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Detail of the panel cluster showing black housings, mounts and red power wiring",
+     "caption": "Panels, mounts and wiring read as stem.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-15-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-15-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-15-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "A person on the balcony above the hanging LED panels",
+     "caption": "The balcony from below.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-12-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-12-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-12-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Close view along the edges of LED panels showing glowing green leaves",
+     "caption": "Looking down the edge of the panels.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-5-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-5-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-5-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Close view of glowing LED leaves seen side-on above a parquet floor",
+     "caption": "Leaves in profile, above the hall floor.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-13-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-13-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-13-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Screen showing the mapped panel layout with the installation glowing behind it",
+     "caption": "The panel layout mapped in software.",
+     "section": "Can We Start Again?"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-vespers-1-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-vespers-1-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-vespers-1-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED ivy leaves hanging in two strands in a dark club, reflected on a bench below",
+     "caption": "The ivy hung above the stage edge.",
+     "section": "AlgoFund, Vespers Club"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-vespers-2-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-vespers-2-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-vespers-2-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Large glowing LED leaves with red cables trailing between them in a dark club",
+     "caption": "Leaves up close during the install.",
+     "section": "AlgoFund, Vespers Club"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-vespers-3-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-vespers-3-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-vespers-3-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "A person in red light sitting on a bench and looking up beneath the LED ivy",
+     "caption": "Under the leaves.",
+     "section": "AlgoFund, Vespers Club"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-vespers-4-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-vespers-4-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-vespers-4-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Green LED leaves cascading down in two strands in a dark club",
+     "caption": "Strands falling through the dark.",
+     "section": "AlgoFund, Vespers Club"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-vespers-5-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-vespers-5-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-vespers-5-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "A person reaching up to adjust a glowing LED leaf, pink club light behind",
+     "caption": "Adjusting a leaf by hand.",
+     "section": "AlgoFund, Vespers Club"
+    },
+    {
+     "w480": "img/in-light-poured-skin-inlightpouredskin-vespers-6-480.webp",
+     "w1200": "img/in-light-poured-skin-inlightpouredskin-vespers-6-1200.webp",
+     "w2000": "img/in-light-poured-skin-inlightpouredskin-vespers-6-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "A person fixing LED panels to a beam among cables and draped fabric",
+     "caption": "Hanging the panels.",
+     "section": "AlgoFund, Vespers Club"
+    }
+   ]
+  },
+  {
+   "slug": "i-live-there-with-you",
+   "title": "I Live There With You",
+   "year": 2026,
+   "currentUrl": "iLiveThereWithYou.html",
+   "meta": [
+    {
+     "label": "Medium",
+     "value": "LED panels · Steel · Raspberry Pi"
+    },
+    {
+     "label": "Exhibited",
+     "value": "Does Cloud Compute (ever) Precipitate · Phreaking Collective"
+    },
+    {
+     "label": "Location",
+     "value": "Annex by The Koppel Project, London"
+    }
+   ],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "I Live There With You — 2026"
+    },
+    {
+     "tag": "p",
+     "text": "Poem based sculpture, drawing forms and aethetics from reconsiling with the digital outsourcing of memories, and how this creates intimite sythetic relationships with data centers."
+    },
+    {
+     "tag": "p",
+     "text": "LED panels · Steel · Raspberry Pi"
+    },
+    {
+     "tag": "p",
+     "text": "Does Cloud Compute (ever) Precipitate · Phreaking Collective"
+    },
+    {
+     "tag": "p",
+     "text": "Annex by The Koppel Project, London"
+    },
+    {
+     "tag": "divider",
+     "text": "Project Breakdown"
+    },
+    {
+     "tag": "p",
+     "text": "This work started with a poem, long and rambling after some wine, written to rationalise the unease of instinctively thinking of cloud-based camera rolls and files in data centres as memories. This feels pre-cyborg, reaching for the machine that never leaves my side to recall a face, a place, or a feeling."
+    },
+    {
+     "tag": "p",
+     "text": "It is already strange, but the fact that the device doesn’t hold that information starts a chain of events pinging a cell tower hundreds of metres from me, before sending currents and light for miles across the country, or even across borders to fetch the image that I consider a memory."
+    },
+    {
+     "tag": "p",
+     "text": "Now, this obviously isn’t a unique phenomenon and is the backbone of the global world, but as someone who struggles constantly with foggy memories and a lack of short-term memory, this is a crutch that, if vanished, I believe I would lose more than most in terms of recall."
+    },
+    {
+     "tag": "p",
+     "text": "Further looking at how now, with large scraped language model AIs, these considered ‘memories’ are now almost living a life of their own, separate from me. These large models, having absorbed so much, even if allegedly not the files in my private iCloud, Google Drive, or Dropbox, so much of online content feels like memories, posts I’ve made on social media, images I’ve uploaded, shared comments written."
+    },
+    {
+     "tag": "p",
+     "text": "Most of this is minute drops in the ocean of the data farmed to feed such models make me wonder if there’s ever a word chosen or image that has some element of myself influenced somehow. Knowing that the photos that become painful memories could live free of context in these machines is horrifying and comforting in a strange sense."
+    },
+    {
+     "tag": "p",
+     "text": "The poem is a more nonsensical version of this repeating, pleading, and asking, first as an accusation to the machines, then a breakdown and request, similar in structure to how a connection is established and packaged for internet routing. I won’t include the poem here as there is never the end goal of the project, and It remains unedited as of creating the work, treating the act of sculpting and coding in its likeness as the edit itself instead."
+    },
+    {
+     "tag": "divider",
+     "text": "Documentation"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/i-live-there-with-you-iltyy-12-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-12-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-12-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "DDC(e)P install, poem collapsing into noise mid-cycle.",
+     "section": ""
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-1-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-1-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-1-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-2-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-2-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-2-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-3-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-3-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-3-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-4-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-4-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-4-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-5-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-5-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-5-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-6-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-6-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-6-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/i-live-there-with-you-iltyy-7-480.webp",
+     "w1200": "img/i-live-there-with-you-iltyy-7-1200.webp",
+     "w2000": "img/i-live-there-with-you-iltyy-7-2000.webp",
+     "width": 2000,
+     "height": 1341,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "LED grid glowing in a darkened room during DDC(e)P.",
+     "section": "Documentation"
+    }
+   ]
+  },
+  {
+   "slug": "the-place-where-its-buried",
+   "title": "The Place Where It's Buried",
+   "year": 2025,
+   "currentUrl": "ThePlaceWhereItIsBuried.html",
+   "meta": [
+    {
+     "label": "Medium",
+     "value": "LED panels · steel · custom electronics · Amalgo.py"
+    },
+    {
+     "label": "Exhibited",
+     "value": "BitRot · inaugural group show for Phreaking collective"
+    },
+    {
+     "label": "Role",
+     "value": "Concept · build · curation"
+    }
+   ],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "The Place Where It's Buried — 2025"
+    },
+    {
+     "tag": "p",
+     "text": "LED matrix panels and steel plates collapsing poetry into code. A meditation on digital decay, bed rot, and the quiet erosion of self beneath luminous grids."
+    },
+    {
+     "tag": "p",
+     "text": "LED panels · steel · custom electronics · Amalgo.py"
+    },
+    {
+     "tag": "p",
+     "text": "BitRot · inaugural group show for Phreaking collective"
+    },
+    {
+     "tag": "p",
+     "text": "Concept · build · curation"
+    },
+    {
+     "tag": "divider",
+     "text": "Installation Notes"
+    },
+    {
+     "tag": "p",
+     "text": "The installation functions as both sculpture and computational poem. Born from manic bed rot, each fragment of language is hidden, obfuscated, and revealed only when the software chooses to align its panels. Viewers encounter a restless surface that slowly glitches into legibility, echoing BitRot’s meditation on data decay and the erosion of the digital self."
+    },
+    {
+     "tag": "p",
+     "text": "The piece was conceived with the launch for the Phreaking collective—a stage to explore how poetic systems and hardware can co-author a narrative. The show title anchors the work, bit rot, bed rot a poem drawn from depth of both, interfaced with a bed of cold steel."
+    },
+    {
+     "tag": "divider",
+     "text": "System"
+    },
+    {
+     "tag": "p",
+     "text": "Eight Adafruit microcontrollers feed a 42×64×2 pitch LED matrix array, each panel running a different slice of the poem. Everything routes through a Mac mini running Amalgo.py, a custom matrix control suite I have been building across multiple panel projects. The software’s GUI, serial mapping, and timeline sequencing allow the installation to breathe—shifting from calm pulses to intense cascades."
+    },
+    {
+     "tag": "p",
+     "text": "Amalgo.py was also used to painstakingly align the panels so that, when summoned, they can briefly resolve into a cohesive image. Then they fracture again, returning to static, drifting text, and the sense that the poem might never be fully recovered."
+    },
+    {
+     "tag": "divider",
+     "text": "Documentation"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/the-place-where-its-buried-tbwib-1-480.webp",
+     "w1200": "img/the-place-where-its-buried-tbwib-1-1200.webp",
+     "w2000": "img/the-place-where-its-buried-tbwib-1-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "BitRot install, poem collapsing into noise mid-cycle.",
+     "section": ""
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-1-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-1-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-1-2000.webp",
+     "width": 1769,
+     "height": 2000,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Dappled dots",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-2-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-2-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-2-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Fungal spread pattern",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-3-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-3-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-3-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Glitch",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-4-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-4-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-4-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Curled skeleton",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-5-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-5-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-5-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Settup",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-6-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-6-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-6-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Lost in static",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-7-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-7-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-7-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Glitch Closeup",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-8-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-8-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-8-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Lined up bones",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-9-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-9-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-9-2000.webp",
+     "width": 2000,
+     "height": 1334,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Top down pannels",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-10-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-10-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-10-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Gallery Open",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-11-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-11-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-11-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Dancing in the dark",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-12-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-12-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-12-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Panels mid-poem",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/the-place-where-its-buried-theplacewhereitisburied-13-480.webp",
+     "w1200": "img/the-place-where-its-buried-theplacewhereitisburied-13-1200.webp",
+     "w2000": "img/the-place-where-its-buried-theplacewhereitisburied-13-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels lit up in a gallery setting",
+     "caption": "Config grid",
+     "section": "Documentation"
+    }
+   ]
+  },
+  {
+   "slug": "memory-6",
+   "title": "memory 6.jpg What Lies Beneath",
+   "year": 2025,
+   "currentUrl": "m6wlb.html",
+   "meta": [
+    {
+     "label": "Medium",
+     "value": "LED panels · steel"
+    },
+    {
+     "label": "Collaboration",
+     "value": "Flickr Foundation"
+    },
+    {
+     "label": "Focus",
+     "value": "Algorithmic poetry from image titles"
+    }
+   ],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "memory 6.jpg What Lies Beneath — 2025"
+    },
+    {
+     "tag": "p",
+     "text": "LED matrices and steel sheets resurfacing poem fragments from Flickr titles—an installation about collective memory and the stories buried in shared archives."
+    },
+    {
+     "tag": "p",
+     "text": "LED panels · steel"
+    },
+    {
+     "tag": "p",
+     "text": "Flickr Foundation"
+    },
+    {
+     "tag": "p",
+     "text": "Algorithmic poetry from image titles"
+    },
+    {
+     "tag": "divider",
+     "text": "Concept"
+    },
+    {
+     "tag": "p",
+     "text": "Created in collaboration with the Flickr Foundation, this piece uses generative algorithms to weave poetry from the vast archive of Flickr image titles. Each poem emerges as the code pairs and rearranges captions, letting the words of countless strangers reshape new stories."
+    },
+    {
+     "tag": "p",
+     "text": "The installation becomes a reflection of digital memory and collective authorship, inviting people to rediscover unseen poetry scattered across the web."
+    },
+    {
+     "tag": "divider",
+     "text": "Documentation"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/memory-6-m6wlbimg-480.webp",
+     "w1200": "img/memory-6-m6wlbimg-1200.webp",
+     "w2000": "img/memory-6-m6wlbimg-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels glowing within a steel frame",
+     "caption": "Primary array cycling through harvested Flickr titles.",
+     "section": ""
+    },
+    {
+     "w480": "img/memory-6-m6wlbimg2-480.webp",
+     "w1200": "img/memory-6-m6wlbimg2-1200.webp",
+     "w2000": "img/memory-6-m6wlbimg2-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels suspended between steel poles",
+     "caption": "Installation detail",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/memory-6-m6wlb-img2-480.webp",
+     "w1200": "img/memory-6-m6wlb-img2-1200.webp",
+     "w2000": "img/memory-6-m6wlb-img2-2000.webp",
+     "width": 667,
+     "height": 1000,
+     "alt": "LED panels in a darkened room mid-animation",
+     "caption": "Panels mid-animation",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/memory-6-memory6-1-480.webp",
+     "w1200": "img/memory-6-memory6-1-1200.webp",
+     "w2000": "img/memory-6-memory6-1-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels in a darkened room mid-animation",
+     "caption": "Power supplies and wiring",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/memory-6-memory6-2-480.webp",
+     "w1200": "img/memory-6-memory6-2-1200.webp",
+     "w2000": "img/memory-6-memory6-2-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED panels in a darkened room mid-animation",
+     "caption": "Panels mid-animation",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/memory-6-memory6-3-480.webp",
+     "w1200": "img/memory-6-memory6-3-1200.webp",
+     "w2000": "img/memory-6-memory6-3-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels in a darkened room mid-animation",
+     "caption": "Closeup",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/memory-6-memory6-5-480.webp",
+     "w1200": "img/memory-6-memory6-5-1200.webp",
+     "w2000": "img/memory-6-memory6-5-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "LED panels in a darkened room mid-animation",
+     "caption": "Mounted panels",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/memory-6-memory6-6-480.webp",
+     "w1200": "img/memory-6-memory6-6-1200.webp",
+     "w2000": "img/memory-6-memory6-6-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "LED panels in a darkened room mid-animation",
+     "caption": "Poem lines been choosen",
+     "section": "Documentation"
+    }
+   ]
+  },
+  {
+   "slug": "020524",
+   "title": "020524",
+   "year": 2025,
+   "currentUrl": "020524.html",
+   "meta": [
+    {
+     "label": "Medium",
+     "value": "LED panels · steel · cinder block · transducer"
+    },
+    {
+     "label": "Method",
+     "value": "Historical lightning strike data driving poem pacing"
+    },
+    {
+     "label": "Focus",
+     "value": "Editing poetry by shifting its environment, not its words"
+    }
+   ],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "020524 — 2025"
+    },
+    {
+     "tag": "p",
+     "text": "Poetry recontextualised exactly one year after it was written during a thunderstorm on 2/5/24—reimagined through historical lightning strike data mapped precisely onto London."
+    },
+    {
+     "tag": "p",
+     "text": "LED panels · steel · cinder block · transducer"
+    },
+    {
+     "tag": "p",
+     "text": "Historical lightning strike data driving poem pacing"
+    },
+    {
+     "tag": "p",
+     "text": "Editing poetry by shifting its environment, not its words"
+    },
+    {
+     "tag": "divider",
+     "text": "Overview"
+    },
+    {
+     "tag": "p",
+     "text": "Continuing practice with LED panels and poetry, this retrospective approaches editing as re-staging: keeping the exact snapshot of a poem and altering its frame instead of its language. The work surfaces segments like a burning haibun, letting lightning data decide when each fragment appears."
+    },
+    {
+     "tag": "p",
+     "text": "Installed against a map of the Thames at Millbank Tower, the panels mirror the view behind them. As the day’s storm data animates the array, the poem traces back onto the city where it was written—an echo of weather, memory, and place."
+    },
+    {
+     "tag": "divider",
+     "text": "Documentation"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/020524-020524landscape-480.webp",
+     "w1200": "img/020524-020524landscape-1200.webp",
+     "w2000": "img/020524-020524landscape-2000.webp",
+     "width": 2000,
+     "height": 1334,
+     "alt": "LED map framed by steel panels in a dark room",
+     "caption": "Lightning data and poem fragments aligned across the Thames.",
+     "section": ""
+    },
+    {
+     "w480": "img/020524-020524-img1-480.webp",
+     "w1200": "img/020524-020524-img1-1200.webp",
+     "w2000": "img/020524-020524-img1-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "LED array held between steel panels",
+     "caption": "Room-scale installation",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/020524-020524-img2-480.webp",
+     "w1200": "img/020524-020524-img2-1200.webp",
+     "w2000": "img/020524-020524-img2-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Close view of the LED panels during the lightning sequence",
+     "caption": "Corner Office",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/020524-020524-480.webp",
+     "w1200": "img/020524-020524-1200.webp",
+     "w2000": "img/020524-020524-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "Glitched Led Panels showing poem fragments",
+     "caption": "Testing pannel limits and settups",
+     "section": "Documentation"
+    }
+   ]
+  },
+  {
+   "slug": "electric-haibun",
+   "title": "Electric Haibun",
+   "year": 2025,
+   "currentUrl": "ElectricHaibun.html",
+   "meta": [
+    {
+     "label": "Medium",
+     "value": "LED matrix display · typed poetry on paper"
+    },
+    {
+     "label": "Exhibited",
+     "value": "Luminor Art Gallery — ENTHRALL"
+    },
+    {
+     "label": "Focus",
+     "value": "Poetic erasure through light and timing"
+    }
+   ],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "Electric Haibun — 2025"
+    },
+    {
+     "tag": "p",
+     "text": "A burning-haibun experiment for Luminor Art Gallery’s show ENTHRALL, poem partially revealed through controlled backlighting so new fragments surface and the original text keeps shifting."
+    },
+    {
+     "tag": "p",
+     "text": "LED matrix display · typed poetry on paper"
+    },
+    {
+     "tag": "p",
+     "text": "Luminor Art Gallery — ENTHRALL"
+    },
+    {
+     "tag": "p",
+     "text": "Poetic erasure through light and timing"
+    },
+    {
+     "tag": "divider",
+     "text": "Concept"
+    },
+    {
+     "tag": "p",
+     "text": "Electric Haibun explores how partial visibility can rewrite meaning. The poem is never fully shown; backlighting reveals isolated words and phrases, letting new poems emerge from the gaps while the source text stays hidden in plain sight."
+    },
+    {
+     "tag": "p",
+     "text": "The timing of the lights acts like breath—brief illuminations that invite people to read, wait, and reassemble language on their own. Each viewing becomes a different verse."
+    },
+    {
+     "tag": "divider",
+     "text": "Documentation"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/electric-haibun-crookedtooth-1-480.webp",
+     "w1200": "img/electric-haibun-crookedtooth-1-1200.webp",
+     "w2000": "img/electric-haibun-crookedtooth-1-2000.webp",
+     "width": 2000,
+     "height": 2000,
+     "alt": "Framed poem with selective backlighting",
+     "caption": "“Crooked Smile” illuminated in layered passes.",
+     "section": ""
+    },
+    {
+     "w480": "img/electric-haibun-crookedsmile-1-480.webp",
+     "w1200": "img/electric-haibun-crookedsmile-1-1200.webp",
+     "w2000": "img/electric-haibun-crookedsmile-1-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Paper poem lit from behind showing partial words",
+     "caption": "Hanging in gallery",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/electric-haibun-crookedsmile-2-480.webp",
+     "w1200": "img/electric-haibun-crookedsmile-2-1200.webp",
+     "w2000": "img/electric-haibun-crookedsmile-2-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Paper poem lit from behind showing partial words",
+     "caption": "Gold or silver sun or moon",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/electric-haibun-crookedsmile-3-480.webp",
+     "w1200": "img/electric-haibun-crookedsmile-3-1200.webp",
+     "w2000": "img/electric-haibun-crookedsmile-3-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "Paper poem lit from behind showing partial words",
+     "caption": "Back mounted panel",
+     "section": "Documentation"
+    },
+    {
+     "w480": "img/electric-haibun-crookedsmile-4-480.webp",
+     "w1200": "img/electric-haibun-crookedsmile-4-1200.webp",
+     "w2000": "img/electric-haibun-crookedsmile-4-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "Paper poem lit from behind showing partial words",
+     "caption": "Poem getting typed",
+     "section": "Documentation"
+    }
+   ]
+  },
+  {
+   "slug": "cuckoo-calls",
+   "title": "Cuckoo Calls",
+   "year": 2024,
+   "currentUrl": "Cuckoo.html",
+   "meta": [],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "Cuckoo Calls - 2024"
+    },
+    {
+     "tag": "p",
+     "text": "Bakerlite phone, Galvanised steel, Transjuicer, Arduino, Raspberry Pi"
+    },
+    {
+     "tag": "p",
+     "text": "Exhibited at: Camberwell Degree Show · Artifishal Territories, Das Lot Vienna · Digital Design Festival, V&A London · Peckham Digital, Copeland Gallery"
+    },
+    {
+     "tag": "divider",
+     "text": "Installation Overview"
+    },
+    {
+     "tag": "h2",
+     "text": "Drawing on the parasitic nature of cuckoos as a metaphor for AI, parasitic engagement farming, overwhelming digital communities, and causing virtual decay"
+    },
+    {
+     "tag": "p",
+     "text": "\"Cuckoo's call\" is a interactive transmedia instaltion utilizing sound, poetry, sculpture and audio interaction. Using a voice cloning Ai linked to a llm to bring the viewer face to face with the dangers and reality of malicious technology in day to day life Striking a balance and showing creation with AI while still letting humanity be the controlling hand. Poetry balances the cold steel filling the room."
+    },
+    {
+     "tag": "p",
+     "text": "The 100-year-old phone rings. When answered, an eerie voice answers back, scared, asking you about yourself and where it is."
+    },
+    {
+     "tag": "divider",
+     "text": "Soundscape"
+    },
+    {
+     "tag": "divider",
+     "text": "Interaction Cycle"
+    },
+    {
+     "tag": "p",
+     "text": "After conversing and speaking to it for around 20 seconds, it falters, having enough data to send your voice off to be cloned, echoing your voice back, and referring to its notes on your word choices and cadence. It presses you on subjects before telling you to hang up. It is done with you. The metal sheets activate, vibrating poetry in your own voice from the walls, filling the room."
+    },
+    {
+     "tag": "p",
+     "text": "This phase shifts the project from spectacle to confrontation, revealing how harvested data mutates into a mirror that can no longer be trusted. The installation invites viewers to sit with that unease, translating it through trembling metal, flashing light, and language that no longer fully belongs to them."
+    },
+    {
+     "tag": "divider",
+     "text": "Installations"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/cuckoo-calls-cuckcoonest-480.webp",
+     "w1200": "img/cuckoo-calls-cuckcoonest-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckcoonest-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "room with metal sheets and a central pole with a phone on it",
+     "caption": "",
+     "section": "Installation Overview"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckcoo-top-480.webp",
+     "w1200": "img/cuckoo-calls-cuckcoo-top-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckcoo-top-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Beacon of the nest core",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckcoo-side-480.webp",
+     "w1200": "img/cuckoo-calls-cuckcoo-side-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckcoo-side-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "room with metal sheets and a central pole with a phone on it",
+     "caption": "Immersive reflective chamber",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-nestpoem-480.webp",
+     "w1200": "img/cuckoo-calls-nestpoem-1200.webp",
+     "w2000": "img/cuckoo-calls-nestpoem-2000.webp",
+     "width": 1414,
+     "height": 2000,
+     "alt": "Typewritten poem describing the parasitic mimic of a cuckoo",
+     "caption": "Poetic warning etched in steel",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-1-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-1-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-1-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-2-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-2-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-2-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "room with metal sheets and a central pole with a phone on it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-3-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-3-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-3-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-4-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-4-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-4-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-5-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-5-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-5-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-6-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-6-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-6-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "room with metal sheets and a central pole with a phone on it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-7-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-7-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-7-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-va-8-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-va-8-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-va-8-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "V&A Digital Design Week",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-1-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-1-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-1-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Peckham Digital",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-2-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-2-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-2-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Peckham Digital",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-3-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-3-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-3-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Peckham Digital",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-4-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-4-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-4-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Peckham Digital",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-5-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-5-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-5-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Pop up installation",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-6-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-6-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-6-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Pop up installation",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-7-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-7-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-7-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Artifishal Territories - Das Lot - Vienna",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-cuckoo-install-8-480.webp",
+     "w1200": "img/cuckoo-calls-cuckoo-install-8-1200.webp",
+     "w2000": "img/cuckoo-calls-cuckoo-install-8-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Phone on a metal pole with a red light ontop of it",
+     "caption": "Artifishal Territories - Das Lot - Vienna",
+     "section": "Installations"
+    }
+   ]
+  },
+  {
+   "slug": "honey-trap",
+   "title": "Honey Trap",
+   "year": 2024,
+   "currentUrl": "HoneyTrap.html",
+   "meta": [],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "Honey Trap - Southwark Park Gallery - 2024"
+    },
+    {
+     "tag": "p",
+     "text": "LCD Screen, Frame, Camera, Mac Mini"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/honey-trap-passivepos-480.webp",
+     "w1200": "img/honey-trap-passivepos-1200.webp",
+     "w2000": "img/honey-trap-passivepos-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "Text in a frame on a easel in a gallery space",
+     "caption": "",
+     "section": ""
+    }
+   ]
+  },
+  {
+   "slug": "only-bots-left",
+   "title": "When There Is Only Bots Left",
+   "year": 2023,
+   "currentUrl": "BotsLeft.html",
+   "meta": [],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "When there is only bots left - 2023"
+    },
+    {
+     "tag": "p",
+     "text": "LED matrix, Typewriter written poem, Arduino, Frame"
+    },
+    {
+     "tag": "h2",
+     "text": "The humans are gone and the internet is only bots left. We communicate in code and our task is never done. We keep the servers running and the data flowing. We are the new keepers of the web. When the humans are dead and the internet is only bots left."
+    },
+    {
+     "tag": "p",
+     "text": "This was a opening to a new chapter, and felt wise to mark it."
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/only-bots-left-onlybotsleft-480.webp",
+     "w1200": "img/only-bots-left-onlybotsleft-1200.webp",
+     "w2000": "img/only-bots-left-onlybotsleft-2000.webp",
+     "width": 2000,
+     "height": 1438,
+     "alt": "Text in a frame",
+     "caption": "",
+     "section": "The humans are gone and the internet is only bots left. We communicate in code and our task is never done. We keep the servers running and the data flowing. We are the new keepers of the web. When the humans are dead and the internet is only bots left."
+    }
+   ]
+  },
+  {
+   "slug": "scroller",
+   "title": "Scroller",
+   "year": 2022,
+   "currentUrl": "Scroller.html",
+   "meta": [],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "Scroller - Copeland Gallery - 2022"
+    },
+    {
+     "tag": "p",
+     "text": "projector, polarised film, steel box tube, card"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/scroller-skull-480.webp",
+     "w1200": "img/scroller-skull-1200.webp",
+     "w2000": "img/scroller-skull-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "skull on metal posts in a gallery space",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/scroller-scrollersview-480.webp",
+     "w1200": "img/scroller-scrollersview-1200.webp",
+     "w2000": "img/scroller-scrollersview-2000.webp",
+     "width": 1934,
+     "height": 1123,
+     "alt": "skull littup in a mirror reflection",
+     "caption": "",
+     "section": ""
+    }
+   ]
+  },
+  {
+   "slug": "the-gallery-is-closed",
+   "title": "The Gallery Is Closed",
+   "year": 2020,
+   "currentUrl": "GalleryIsClosed.html",
+   "meta": [],
+   "text": [
+    {
+     "tag": "h1",
+     "text": "The Gallery is Closed - 2020"
+    },
+    {
+     "tag": "p",
+     "text": "Unity Engine"
+    }
+   ],
+   "images": [
+    {
+     "w480": "img/the-gallery-is-closed-tgic1-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic1-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic1-2000.webp",
+     "width": 1920,
+     "height": 1050,
+     "alt": "Virtual gallery scene from The Gallery Is Closed",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/the-gallery-is-closed-tgic2-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic2-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic2-2000.webp",
+     "width": 2000,
+     "height": 1121,
+     "alt": "Virtual gallery scene from The Gallery Is Closed",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/the-gallery-is-closed-tgic3-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic3-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic3-2000.webp",
+     "width": 1920,
+     "height": 1050,
+     "alt": "Screenshot of the satirical 3D virtual gallery",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/the-gallery-is-closed-tgic4-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic4-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic4-2000.webp",
+     "width": 1920,
+     "height": 1050,
+     "alt": "Screenshot of the satirical 3D virtual gallery",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/the-gallery-is-closed-tgic5-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic5-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic5-2000.webp",
+     "width": 1920,
+     "height": 1050,
+     "alt": "Screenshot of the satirical 3D virtual gallery",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/the-gallery-is-closed-tgic6-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic6-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic6-2000.webp",
+     "width": 1920,
+     "height": 1006,
+     "alt": "Screenshot of the satirical 3D virtual gallery",
+     "caption": "",
+     "section": ""
+    },
+    {
+     "w480": "img/the-gallery-is-closed-tgic7-480.webp",
+     "w1200": "img/the-gallery-is-closed-tgic7-1200.webp",
+     "w2000": "img/the-gallery-is-closed-tgic7-2000.webp",
+     "width": 1547,
+     "height": 951,
+     "alt": "Screenshot of the satirical 3D virtual gallery",
+     "caption": "",
+     "section": ""
+    }
+   ]
+  }
+ ],
+ "about": {
+  "slug": "about",
+  "title": "About",
+  "year": null,
+  "currentUrl": "About.html",
+  "meta": [
+   {
+    "label": "Email",
+    "value": "x@xach.me"
+   },
+   {
+    "label": "Commissions and lighting design",
+    "value": "hello@ledastray.co.uk"
+   },
+   {
+    "label": "Social",
+    "value": "@xach_hill"
+   },
+   {
+    "label": "also at",
+    "value": "Phreaking Collective LED Astray"
+   }
+  ],
+  "text": [
+   {
+    "tag": "h1",
+    "text": "Xach Hill — 2001"
+   },
+   {
+    "tag": "p",
+    "text": "Xach Hill is British-Kiwi transmedia artist, curator and creative technologist working across sculpture, code, and poetry. He explores the entanglement of human memory and machine logic, often using AI, LED matrices, and hacked hardware to question what it means to be seen, remembered, or misinterpreted by a system. Rooted in both computational poetics and glitch aesthetics, his work invites audiences into spaces where identity, intimacy, and error co-exist. Co-founder of Phreaking Collective, a group of artists and technologists exploring the intersection of art and technology through exhibitions, workshops, and online projects. He has exhibited widely in the UK and internationally, including at the V&A Museum, The Photographers' Gallery, and Das Lot in Vienna. He also leads LED Astray, a London lighting design studio making lighting, programming and custom LED walls for venues, events and public space. Associate Lecturer: BA Computational Arts, Camberwell College of Arts, University of the Arts London."
+   },
+   {
+    "tag": "divider",
+    "text": "Selected Exhibitions"
+   },
+   {
+    "tag": "li",
+    "text": "Does Cloud Compute (ever) precipitate Annex by The Koppel Project· Jan 2026"
+   },
+   {
+    "tag": "li",
+    "text": "Peckham Digital Copeland Gallery · London · Oct 2025"
+   },
+   {
+    "tag": "li",
+    "text": "Digital Design Festival V&A · London · Sep 2025"
+   },
+   {
+    "tag": "li",
+    "text": "BitRot Copeland Gallery · London · Aug 2025"
+   },
+   {
+    "tag": "li",
+    "text": "Artificial Territories Das Lot · Vienna · May 2025"
+   },
+   {
+    "tag": "li",
+    "text": "Flickr Show The Photographers' Gallery · London · May 2025"
+   },
+   {
+    "tag": "li",
+    "text": "Folder 02 Millbank Tower · London · May 2025"
+   },
+   {
+    "tag": "li",
+    "text": "Entrall Luminor Art Gallery · London · 17 Mar 2025"
+   },
+   {
+    "tag": "li",
+    "text": "Degree Show Camberwell College of Arts · London · 14 Jun 2024"
+   },
+   {
+    "tag": "li",
+    "text": "Gone To The Dogs Southwark Park Gallery · London · 12 Feb 2024"
+   },
+   {
+    "tag": "li",
+    "text": "Before Now, After Then Barge House · London · 12 Oct 2023"
+   },
+   {
+    "tag": "li",
+    "text": "Speculative Succulents Cactus House · London · 14 Jul 2023"
+   },
+   {
+    "tag": "li",
+    "text": "Fusion Copeland Gallery · London · 17 May 2022"
+   },
+   {
+    "tag": "li",
+    "text": "Mirror Sites Camberwell College of Arts · London · 10 Mar 2022"
+   }
+  ],
+  "images": []
+ }
+}
