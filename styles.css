@@ -325,6 +325,11 @@ nav a:hover {
   max-width: 720px;
 }
 
+.about-lede a {
+  color: #e9e7db;
+  text-underline-offset: 0.2em;
+}
+
 .project-lede {
   font-size: 1.1rem;
   line-height: 1.9;
@@ -334,7 +339,7 @@ nav a:hover {
 
 .about-contact {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.75rem 1rem;
   padding: 1rem 0 1.25rem;
   border-top: 1px solid rgba(233, 231, 219, 0.18);
