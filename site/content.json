@@ -1066,7 +1066,7 @@
     },
     {
      "tag": "p",
-     "text": "Exhibited at: Camberwell Degree Show · Artifishal Territories, Das Lot Vienna · Digital Design Festival, V&A London · Peckham Digital, Copeland Gallery"
+     "text": "Exhibited at: Camberwell Degree Show · Artifishal Territories, Das Lot Vienna · Digital Design Festival, V&A London · Peckham Digital, Copeland Gallery · River Recital, SS Robin, London"
     },
     {
      "tag": "divider",
@@ -1304,6 +1304,66 @@
      "height": 2000,
      "alt": "Phone on a metal pole with a red light ontop of it",
      "caption": "Artifishal Territories - Das Lot - Vienna",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-ss-robin-1-480.webp",
+     "w1200": "img/cuckoo-calls-ss-robin-1-1200.webp",
+     "w2000": "img/cuckoo-calls-ss-robin-1-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "An LED panel reading Xach Hill, Cuckoo Calls, beside the doorway to a lit room in a ship’s hold",
+     "caption": "River Recital, SS Robin, London",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-ss-robin-2-480.webp",
+     "w1200": "img/cuckoo-calls-ss-robin-2-1200.webp",
+     "w2000": "img/cuckoo-calls-ss-robin-2-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "The telephone on its steel pole between two lit metal sheets, seen through a doorway in the hold",
+     "caption": "River Recital, SS Robin, London",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-ss-robin-3-480.webp",
+     "w1200": "img/cuckoo-calls-ss-robin-3-1200.webp",
+     "w2000": "img/cuckoo-calls-ss-robin-3-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "A visitor standing at the telephone between the metal sheets",
+     "caption": "River Recital, SS Robin, London",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-ss-robin-4-480.webp",
+     "w1200": "img/cuckoo-calls-ss-robin-4-1200.webp",
+     "w2000": "img/cuckoo-calls-ss-robin-4-2000.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "A visitor listening on the handset, its cord stretched from the pole",
+     "caption": "River Recital, SS Robin, London",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-ss-robin-5-480.webp",
+     "w1200": "img/cuckoo-calls-ss-robin-5-1200.webp",
+     "w2000": "img/cuckoo-calls-ss-robin-5-2000.webp",
+     "width": 1333,
+     "height": 2000,
+     "alt": "Two visitors facing each other across the pole, sharing the handset",
+     "caption": "River Recital, SS Robin, London",
+     "section": "Installations"
+    },
+    {
+     "w480": "img/cuckoo-calls-ss-robin-6-480.webp",
+     "w1200": "img/cuckoo-calls-ss-robin-6-1200.webp",
+     "w2000": "img/cuckoo-calls-ss-robin-6-2000.webp",
+     "width": 1500,
+     "height": 2000,
+     "alt": "The black telephone handset hanging on its welded steel pole",
+     "caption": "River Recital, SS Robin, London",
      "section": "Installations"
     }
    ]
